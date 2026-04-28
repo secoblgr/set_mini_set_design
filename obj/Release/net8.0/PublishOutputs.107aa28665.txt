@@ -1,0 +1,8 @@
+C:\Users\Seckin\Desktop\JewelryComposer\obj\Release\net8.0\PubTmp\Out\JewelryComposer.exe
+C:\Users\Seckin\Desktop\JewelryComposer\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+C:\Users\Seckin\Desktop\JewelryComposer\obj\Release\net8.0\PubTmp\Out\appsettings.json
+C:\Users\Seckin\Desktop\JewelryComposer\obj\Release\net8.0\PubTmp\Out\JewelryComposer.dll
+C:\Users\Seckin\Desktop\JewelryComposer\obj\Release\net8.0\PubTmp\Out\JewelryComposer.deps.json
+C:\Users\Seckin\Desktop\JewelryComposer\obj\Release\net8.0\PubTmp\Out\JewelryComposer.runtimeconfig.json
+C:\Users\Seckin\Desktop\JewelryComposer\obj\Release\net8.0\PubTmp\Out\JewelryComposer.pdb
+C:\Users\Seckin\Desktop\JewelryComposer\obj\Release\net8.0\PubTmp\Out\SixLabors.ImageSharp.dll
